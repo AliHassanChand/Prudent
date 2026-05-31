@@ -1,0 +1,6 @@
+{
+  "name": "Prudent Asset Management",
+  "description": "Premium UK property and asset management platform for landlords, investors, and tenants across London.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
